@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Muhammad Al Khalaf | محمد الخلف
+# 👋 Muhammad Abdullah Alkhalaf | محمد عبدالله الخلف
 
 ### 📊 Econometrics Researcher & R Developer | باحث ومطوّر في الاقتصاد القياسي
 
